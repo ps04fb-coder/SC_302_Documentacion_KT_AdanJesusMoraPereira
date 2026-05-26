@@ -1,2 +1,8 @@
-# SC_302_Documentacion_KT_AdanJesusMoraPereira
+# SC\_302\_Documentacion\_KT\_AdanJesusMoraPereira
+
 Laboratorio de Git
+
+
+
+Esta es mi primera práctica con GitHub
+
